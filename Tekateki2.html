@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TEKA-TEKI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        .teka-teki-box {
+            background: white;
+            display: inline-block;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #aaa;
+            max-width: 500px;
+        }
+        input[type="text"] {
+            padding: 10px;
+            width: 80%;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+        button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #feedback {
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>TEKA-TEKI</h1>
+    <div class="teka-teki-box">
+        <p><strong>Teka-teki:</strong></p>
+        <p>
+            Aku adalah seekor hewan. Jumlah kakiku ada empat buah. Aku memiliki ekor. Aku juga memiliki belalai.
+            <br>Siapakah aku?
+        </p>
+
+        <input type="text" id="jawaban" placeholder="Ketik jawaban Anda di sini">
+        <br>
+        <button onclick="periksaJawaban()">Cek Jawaban</button>
+
+        <p id="feedback"></p>
+    </div><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TEKA-TEKI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        .teka-teki-box {
+            background: white;
+            display: inline-block;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #aaa;
+            max-width: 500px;
+        }
+        input[type="text"] {
+            padding: 10px;
+            width: 80%;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+        button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #feedback {
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>TEKA-TEKI</h1>
+    <div class="teka-teki-box">
+        <p><strong>Teka-teki:</strong></p>
+        <p>
+            Aku adalah seekor hewan. Jumlah kakiku ada empat buah. Aku memiliki ekor. Aku juga memiliki belalai.
+            <br>Siapakah aku?
+        </p>
+
+        <input type="text" id="jawaban" placeholder="Ketik jawaban Anda di sini">
+        <br>
+        <button onclick="periksaJawaban()">Cek Jawaban</button>
+
+        <p id="feedback"></p>
+    </div>
+
+    <script>
+        function periksaJawaban() {
+            const jawaban = document.getElementById("jawaban").value.trim().toLowerCase();
+            const feedback = document.getElementById("feedback");
+
+            if (jawaban === "gajah") {
+                feedback.style.color = "green";
+                feedback.textContent = "Jawaban Anda benar, hebat!";
+            } else {
+                feedback.style.color = "red";
+                feedback.textContent = "Jawaban Anda salah, silahkan coba lagi.";
+            }
+        }
+    </script>
+</body>
+</html>
+
+
+    <script>
+        function periksaJawaban() {
+            const jawaban = document.getElementById("jawaban").value.trim().toLowerCase();
+            const feedback = document.getElementById("feedback");
+
+            if (jawaban === "gajah") {
+                feedback.style.color = "green";
+                feedback.textContent = "Jawaban Anda benar, hebat!";
+            } else {
+                feedback.style.color = "red";
+                feedback.textContent = "Jawaban Anda salah, silahkan coba lagi.";
+            }
+        }
+    </script>
+</body>
+</html>
